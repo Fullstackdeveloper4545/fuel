@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Fuel nozzle illustration">
+  <defs>
+    <linearGradient id="nozzleBody" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#5ad4ff"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="hose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4fd1ff"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 660c40-140 160-210 300-90" stroke="url(#hose)" stroke-width="26" />
+    <path d="M430 420c-30-30-60-80-80-140l80-30 60 120z" fill="url(#nozzleBody)" opacity="0.12" />
+    <path d="M430 420l80-40-60-120-80 30z" fill="url(#nozzleBody)" stroke="url(#nozzleBody)" stroke-width="18" />
+    <path d="M470 230l90-40c12-5 26 1 31 13l12 30c5 12-1 26-13 31l-90 40z" fill="url(#nozzleBody)" stroke="url(#nozzleBody)" stroke-width="16" />
+    <path d="M520 200l-36-78" stroke="url(#nozzleBody)" stroke-width="18" />
+    <path d="M438 405l-45 20" stroke="url(#nozzleBody)" stroke-width="12" />
+    <path d="M320 660c10 10 22 22 38 24 26 5 66-34 80-70" stroke="url(#hose)" stroke-width="20" opacity="0.6" />
+  </g>
+</svg>
